@@ -1,0 +1,9 @@
+[project]
+name = "siud"
+version = "1.0.0"
+description = "Sales up, inventory down: a quarterly-filing stock signal and its backtest (WRDS)"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "pandas>=2.1", "wrds>=3.1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
